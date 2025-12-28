@@ -1,0 +1,69 @@
+# Arduino IDE
+*.bin
+*.elf
+*.hex
+*.o
+*.d
+*.eep
+*.lst
+*.map
+*.sym
+*.lss
+*.tmp
+*.srec
+*.ino.hex
+*.ino.bin
+*.ino.elf
+
+# ESP32 / M5Stack specific
+build/
+sdkconfig
+sdkconfig.old
+components/
+managed_components/
+.pio/
+.vscode/settings.json
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+
+# Python (if any)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Node.js (if any)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Other
+*.zip
+*.tar.gz
